@@ -5,7 +5,7 @@ I'm a software engineer and AI researcher passionate about building intelligent,
 🎓 **Education:**  
 - M.Math in Computer Science – University of Waterloo  
 - B.Eng in Computer Engineering – TMU (formerly Ryerson)
-- 
+
 ---
 
 🔭 **Areas of Interest**
@@ -17,14 +17,6 @@ I'm a software engineer and AI researcher passionate about building intelligent,
 ---
 
 🔗 **Portfolio:** [zeshanfayyaz.com](https://zeshanfayyaz.com)
-
----
-
-📚 **Highlights**
-- Published research in **federated learning**, **homomorphic encryption**, and **recommendation systems** (~500 citations)  
-- Built NLP-based LaTeX parser for metadata extraction  
-- Developed LLM-powered RAG assistant using FAISS, Ollama, and FastAPI  
-- Contributed to the open-source [JupyterLab-Git](https://github.com/jupyterlab/jupyterlab-git) plugin
 
 ---
 
