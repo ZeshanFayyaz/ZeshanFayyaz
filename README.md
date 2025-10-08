@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi there, I'm Zeshan Fayyaz
 
-<!--
-**ZeshanFayyaz/ZeshanFayyaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer and AI researcher focused on building intelligent, scalable systems that solve real-world problems. My work spans **machine learning, federated learning, distributed systems, and backend engineering**, often bridging the gap between research and production-grade software.
 
-Here are some ideas to get you started:
+ **Education:** Master’s in Mathematics, Computer Science from the University of Waterloo. B.Eng in Computer Engineering from Toronto Metropolitan University. 
+ **Specialties:** AI/ML, backend systems, RAG pipelines, privacy-preserving computation, distributed learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔗 My Work
+
+-  **Portfolio:** [zeshanfayyaz.com](https://zeshanfayyaz.com)  
+-  [Resume](https://zeshanfayyaz.com/resume/)  
+-  [Publications & Projects](https://zeshanfayyaz.com/projectpub/)  
+
+---
+
+## 🧠 Highlights
+
+-  Published influencial and novel research on **federated learning, homomorphic encryption**, and **recommendation systems**
+-  Built a **LaTeX-based scientific paper parser** using NLP and regex for metadata extraction. Further improved by using MCP + RAG + LLM.   
+-  Developed an **LLM-powered knowledge assistant** using RAG, FAISS, and Ollama  
+-  Contributed to the open-source [JupyterLab-Git](https://github.com/jupyterlab/jupyterlab-git) plugin, improving credential caching and UX
+
+---
+
+## 🤝 Let’s Connect
+
+-  [LinkedIn](https://www.linkedin.com/in/zeshan-fayyaz/)  
+-  [Google Scholar](https://scholar.google.com/citations?user=ck6Z5MQAAAAJ)  
+-  Email: zeshanfayyaz98@gmail.com
