@@ -16,12 +16,12 @@ I'm a software engineer and AI researcher passionate about building intelligent,
 
 ---
 
-🔗 **Portfolio:** [zeshanfayyaz.com](https://zeshanfayyaz.com)
+🔗 **Portfolio:** [zeshanfayyaz.ca](https://zeshanfayyaz.ca)
 
 ---
 
 📬 **Let's Connect**
-- [Contact me or book a 1:1 coffee chat](https://zeshanfayyaz.com/contact/)
+- [Contact me or book a 1:1 coffee chat](https://zeshanfayyaz.ca/contact/)
 - [LinkedIn](https://www.linkedin.com/in/zeshan-fayyaz/)  
 
 
